@@ -72,37 +72,34 @@ Choose R1 = 1kΩ, Rf=10kΩ
 6.	Practical output & theoretical calculation should be approximately equal.
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
-**PIN DIAGRAM:**
-
-**INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
+**PIN DIAGRAM,INVERTING AMPLIFIER,NON INVERTING AMPLIFIER:**
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/d531f114-2c7d-4959-b965-19e555ad5039" />
 
 
-  **MODEL GRAPH:**
+
+**MODEL GRAPH:**
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/72f07fc6-c600-46ff-8465-dea82ff40c20" />
 
 
-  **TABULATION:**
- 
+**GRAPH INVERTING,NON INVERTING:**
+ <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/6b6c8efc-65c4-4e91-bba0-6f3762800b6f" />
+ <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0386ef6e-cba1-4cda-8ab8-73adc0d46ce3" />
+**output INVERTING,NON INVERTING:**
+<img width="987" height="1280" alt="image" src="https://github.com/user-attachments/assets/43e1df3f-198f-4f21-a666-ee639722b339" />
+<img width="656" height="868" alt="image" src="https://github.com/user-attachments/assets/c059ff43-ec7f-4b93-803e-95d6d1d780db" />
 
-**MODEL CALCULATION:**
+**TABULATION INVERTING,NON INVERTING:**
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/eb15ce43-deef-422c-998d-7298b721872a" />
 
-**NON INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
+**DIFFERENTIAL AMPLIFIER,MODEL GRAPH:**
+<img width="1080" height="769" alt="image" src="https://github.com/user-attachments/assets/f68837ea-f5c2-445c-9edd-e2e86b4b1d5c" /> 
+**GRAPH**
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b4db0c19-2787-4502-94a3-7ba578d4d90b" />
 
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
-
-  **DIFFERENTIAL AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
-
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
+**TABULATION:**
+<img width="1080" height="1224" alt="image" src="https://github.com/user-attachments/assets/52633601-8ced-4cda-8b6d-a27c0e61ae3e" />
+ **output:**
+ <img width="612" height="768" alt="image" src="https://github.com/user-attachments/assets/bc7c9b24-9287-4540-8758-ed1f5a2f496b" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -112,10 +109,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Save the file by giving file name.
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
-  **LT SPICE**
-  **CIRCUIT and Waveform**
-  
+
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
